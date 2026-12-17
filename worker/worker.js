@@ -1,4 +1,5 @@
 // VPNGate Clean Mihomo — 单文件 Cloudflare Worker（单文件即可直接粘贴部署，无需构建步骤）
+//deploy
 // 衍生自 RememberOurPromise/OpenVPNGate4Mihomo (The Unlicense / public domain)
 // Authors: @ZJH233-tech & Doubao AI — 新增 IP 纯净度/风险引擎、纯净订阅、VPS 优选配套
 
