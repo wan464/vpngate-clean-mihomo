@@ -10,4 +10,4 @@ jobs:
       - name: Trigger Cloudflare Workers build
         env:
           CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
-        run: curl -fsS -X POST "$CF_DEPLOY_HOOK"
+        run: curl -sS -X POST -w "\nHTTP %{http_code}\n" "$CF_DEPLOY_HOOK"
